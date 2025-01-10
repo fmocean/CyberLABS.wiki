@@ -5,4 +5,4 @@ Unveil the hidden flaws lurking within the fabric of web applications.
 The web holds secrets—dare to uncover them?
 
 ## Subpages:
-- [Active Information Gathering 🌐🔍](Web-Application-Attacks/Active-Information-Gathering)
+- [Active Information Gathering 🌐🔍](https://github.com/fmocean/CyberLABS/wiki/Active-Information-Gathering-%F0%9F%8C%90%F0%9F%94%8D)
