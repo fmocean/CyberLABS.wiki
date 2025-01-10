@@ -6,6 +6,7 @@ Step into the shadows of the unknown. 🌑 This is CyberLABS, where curiosity me
 The digital world is a vast ocean, teeming with opportunities and hidden dangers. 🌊 Dive deep into our specialized labs to uncover vulnerabilities, explore exploits, and learn to navigate the intricate web of cybersecurity.
 
 Explore the Depths of Cybersecurity:
+
 🌐 [Web Application Attacks](https://github.com/fmocean/CyberLABS/wiki/Web-Application-Attacks-%F0%9F%8C%90%F0%9F%95%B8%EF%B8%8F)
 Uncover the secrets buried within web applications. Manipulate, exploit, and rewrite the rules of engagement.
 
